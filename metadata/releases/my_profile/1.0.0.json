@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "provider": "static",
+  "miniProgramId": "my_profile",
+  "version": "1.0.0",
+  "screenFormat": "mp",
+  "screenSchemaVersion": 1,
+  "publishedAtUtc": "2026-06-15T17:50:15.952664Z",
+  "artifacts": {
+    "manifestPath": "manifests/my_profile/versions/1.0.0.json",
+    "latestManifestPath": "manifests/my_profile/latest.json",
+    "screensBasePath": "screens/my_profile/1.0.0/",
+    "assetsBasePath": "assets/my_profile/1.0.0/"
+  }
+}

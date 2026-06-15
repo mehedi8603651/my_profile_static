@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "provider": "static",
+  "miniProgramId": "my_profile",
+  "latestVersion": "1.0.0",
+  "screenFormat": "mp",
+  "screenSchemaVersion": 1,
+  "updatedAtUtc": "2026-06-15T17:50:15.952664Z",
+  "releasePath": "metadata/releases/my_profile/1.0.0.json"
+}

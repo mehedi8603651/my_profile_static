@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "screenId": "my_profile_home",
+  "root": {
+    "type": "safeArea",
+    "props": {
+      "bottom": true,
+      "left": true,
+      "right": true,
+      "top": true
+    },
+    "children": [
+      {
+        "type": "padding",
+        "props": {
+          "padding": {
+            "bottom": 16,
+            "left": 16,
+            "right": 16,
+            "top": 16
+          }
+        },
+        "children": [
+          {
+            "type": "column",
+            "props": {},
+            "children": [
+              {
+                "type": "heading",
+                "props": {
+                  "data": "Mehedi"
+                },
+                "children": []
+              },
+              {
+                "type": "text",
+                "props": {
+                  "data": "Mini-Program Platform Builder"
+                },
+                "children": []
+              },
+              {
+                "type": "card",
+                "props": {},
+                "children": [
+                  {
+                    "type": "column",
+                    "props": {},
+                    "children": [
+                      {
+                        "type": "text",
+                        "props": {
+                          "data": "Dhaka, Bangladesh"
+                        },
+                        "children": []
+                      },
+                      {
+                        "type": "text",
+                        "props": {
+                          "data": "Building lightweight mini-program experiences for Flutter host apps."
+                        },
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "primaryButton",
+                "props": {
+                  "action": {
+                    "type": "navigation.openScreen",
+                    "props": {
+                      "screenId": "my_profile_details"
+                    }
+                  },
+                  "label": "View Details"
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

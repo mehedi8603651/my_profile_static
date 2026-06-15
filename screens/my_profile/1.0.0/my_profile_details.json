@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "screenId": "my_profile_details",
+  "root": {
+    "type": "safeArea",
+    "props": {
+      "bottom": true,
+      "left": true,
+      "right": true,
+      "top": true
+    },
+    "children": [
+      {
+        "type": "padding",
+        "props": {
+          "padding": {
+            "bottom": 16,
+            "left": 16,
+            "right": 16,
+            "top": 16
+          }
+        },
+        "children": [
+          {
+            "type": "column",
+            "props": {},
+            "children": [
+              {
+                "type": "heading",
+                "props": {
+                  "data": "About Mehedi"
+                },
+                "children": []
+              },
+              {
+                "type": "card",
+                "props": {},
+                "children": [
+                  {
+                    "type": "column",
+                    "props": {},
+                    "children": [
+                      {
+                        "type": "text",
+                        "props": {
+                          "data": "Focus: Flutter, developer tools, and portable UI systems"
+                        },
+                        "children": []
+                      },
+                      {
+                        "type": "text",
+                        "props": {
+                          "data": "Experience: Creates tools that help apps load small feature modules from static artifacts."
+                        },
+                        "children": []
+                      },
+                      {
+                        "type": "text",
+                        "props": {
+                          "data": "Favorite workflow: Build, preview, publish, embed, test"
+                        },
+                        "children": []
+                      },
+                      {
+                        "type": "text",
+                        "props": {
+                          "data": "Contact: mehedi@example.com"
+                        },
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "secondaryButton",
+                "props": {
+                  "action": {
+                    "type": "navigation.popScreen",
+                    "props": {}
+                  },
+                  "label": "Back"
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
